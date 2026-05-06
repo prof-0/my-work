@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mahmoud (Zero) — Software Engineer & UI Developer. Production-ready, secure, and pixel-perfect web solutions for freelance clients." />
+  <meta name="author" content="Mahmoud Zero" />
+
+  <!-- Open Graph for social sharing previews -->
+  <meta property="og:title" content="Freelance Web Vault — Mahmoud (Zero)" />
+  <meta property="og:description" content="Production-Ready, Secure, and Pixel-Perfect Web Solutions." />
+  <meta property="og:type" content="website" />
+
+  <title>Freelance Web Vault | Mahmoud (Zero)</title>
+
+  <!-- Preconnect to Google Fonts for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       SKIP LINK — Accessibility: lets keyboard users skip nav
+  ============================================================ -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================================================
+       SITE HEADER / HERO
+  ============================================================ -->
+  <header class="site-header" role="banner">
+
+    <!-- Top navigation bar -->
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <span class="nav-logo" aria-label="Site logo">
+        <span class="logo-bracket">{</span>
+        <span class="logo-text">WebVault</span>
+        <span class="logo-bracket">}</span>
+      </span>
+
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#showcase" class="nav-link">Projects</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="mailto:your.email@example.com" class="nav-link nav-link--cta" aria-label="Hire Mahmoud Zero">
+            Hire Me
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero content -->
+    <div class="hero" role="region" aria-labelledby="hero-heading">
+
+      <!-- Decorative terminal prompt — hidden from screen readers -->
+      <p class="hero-prompt" aria-hidden="true">
+        <span class="prompt-symbol">~/portfolio</span>
+        <span class="prompt-cursor">▋</span>
+      </p>
+
+      <h1 class="hero-name" id="hero-heading">
+        Mahmoud
+        <span class="hero-alias">(Zero)</span>
+      </h1>
+
+      <p class="hero-role">Software Engineer &amp; UI Developer</p>
+
+      <p class="hero-tagline">
+        Delivering <strong>Production-Ready</strong>, <strong>Secure</strong>,
+        and <strong>Pixel-Perfect</strong> Web Solutions.
+      </p>
+
+      <div class="hero-stats" aria-label="Quick stats">
+        <div class="stat">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true">|</div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true">|</div>
+        <div class="stat">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a
+          href="#showcase"
+          class="btn btn--primary"
+          aria-label="View my project showcase"
+        >
+          View My Work
+          <svg class="btn-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+          </svg>
+        </a>
+
+        <div class="social-links" role="list" aria-label="Social profiles">
+          <a
+            href="https://github.com/your-username"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            role="listitem"
+            aria-label="Visit my GitHub profile (opens in new tab)"
+          >
+            <!-- GitHub SVG Icon -->
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <a
+            href="https://linkedin.com/in/your-profile"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            role="listitem"
+            aria-label="Visit my LinkedIn profile (opens in new tab)"
+          >
+            <!-- LinkedIn SVG Icon -->
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <!-- /hero -->
+
+  </header>
+  <!-- /site-header -->
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         SHOWCASE SECTION
+    ============================================================ -->
+    <section class="showcase" id="showcase" aria-labelledby="showcase-heading">
+
+      <div class="section-header">
+        <p class="section-label" aria-hidden="true">// projects</p>
+        <h2 class="section-title" id="showcase-heading">
+          Project Showcase
+        </h2>
+        <p class="section-subtitle">
+          Each project is built to production standards — responsive, accessible, and optimized.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+        <button class="filter-btn filter-btn--active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="css" aria-pressed="false">CSS</button>
+        <button class="filter-btn" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        <button class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+        <button class="filter-btn" data-filter="html" aria-pressed="false">HTML</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="project-grid" role="list" aria-label="Project showcase">
+
+        <!-- ─── CARD 1: 3D Flip Restaurant Menu ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="html css"
+          aria-label="Project: 3D Flip Restaurant Menu"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <!-- CSS-based icon representing a flip card -->
+            <div class="card-icon card-icon--flip">
+              <div class="flip-demo">
+                <div class="flip-front">
+                  <span>MENU</span>
+                </div>
+                <div class="flip-back">
+                  <span>★ Chef</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">UI / Animation</span>
+              <span class="card-status card-status--live" aria-label="Status: Live">● Live</span>
+            </div>
+
+            <h3 class="card-title">3D Flip Restaurant Menu</h3>
+
+            <p class="card-description">
+              Pure CSS 3D transforms with perspective and backface-visibility.
+              Achieves silky 60fps by compositing only <code>transform</code> and <code>opacity</code>.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--html" role="listitem">HTML5</li>
+              <li class="badge badge--css" role="listitem">CSS3</li>
+              <li class="badge badge--css" role="listitem">CSS Grid</li>
+            </ul>
+
+            <div class="card-actions">
+              <a
+                href="#"
+                class="btn btn--small btn--primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View live demo of 3D Flip Restaurant Menu (opens in new tab)"
+              >
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a
+                href="#"
+                class="btn btn--small btn--ghost"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View source code of 3D Flip Restaurant Menu on GitHub (opens in new tab)"
+              >
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 1 -->
+
+        <!-- ─── CARD 2: Responsive Navigation Bar ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="html css javascript"
+          aria-label="Project: Responsive Navigation Bar"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <div class="card-icon card-icon--nav">
+              <div class="nav-demo">
+                <div class="nav-demo-bar">
+                  <div class="nav-demo-logo"></div>
+                  <div class="nav-demo-links">
+                    <div class="nav-demo-link"></div>
+                    <div class="nav-demo-link"></div>
+                    <div class="nav-demo-link"></div>
+                  </div>
+                </div>
+                <div class="nav-demo-hamburger">
+                  <div></div><div></div><div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">UI / Component</span>
+              <span class="card-status card-status--live" aria-label="Status: Live">● Live</span>
+            </div>
+
+            <h3 class="card-title">Responsive Navigation Bar</h3>
+
+            <p class="card-description">
+              Accessible hamburger menu with smooth CSS transitions. Zero layout
+              shift, ARIA-compliant, and keyboard-navigable out of the box.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--html" role="listitem">HTML5</li>
+              <li class="badge badge--css" role="listitem">CSS3</li>
+              <li class="badge badge--js" role="listitem">JavaScript</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Responsive Navigation Bar">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" aria-label="View source code of Responsive Navigation Bar">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 2 -->
+
+        <!-- ─── CARD 3: Automation Scripts ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="python"
+          aria-label="Project: Web Automation Scripts"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <div class="card-icon card-icon--python">
+              <div class="terminal-demo">
+                <div class="terminal-bar">
+                  <span class="t-dot t-dot--red"></span>
+                  <span class="t-dot t-dot--yellow"></span>
+                  <span class="t-dot t-dot--green"></span>
+                </div>
+                <div class="terminal-body">
+                  <span class="t-line"><em class="t-key">import</em> selenium</span>
+                  <span class="t-line"><em class="t-key">def</em> scrape():</span>
+                  <span class="t-line t-indent">driver.get(url)</span>
+                  <span class="t-line t-cursor">▋</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Automation / Backend</span>
+              <span class="card-status card-status--wip" aria-label="Status: In Progress">● WIP</span>
+            </div>
+
+            <h3 class="card-title">Web Automation Scripts</h3>
+
+            <p class="card-description">
+              Python-powered scrapers and automation bots using Selenium &amp;
+              BeautifulSoup. Handles dynamic SPAs, pagination, and exports clean CSV/JSON.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--python" role="listitem">Python</li>
+              <li class="badge badge--python" role="listitem">Selenium</li>
+              <li class="badge badge--python" role="listitem">BeautifulSoup</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Web Automation Scripts">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" aria-label="View source code of Web Automation Scripts">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 3 -->
+
+        <!-- ─── CARD 4: CSS Dashboard UI ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="html css"
+          aria-label="Project: Admin Dashboard UI"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <div class="card-icon card-icon--dashboard">
+              <div class="dashboard-demo">
+                <div class="dash-sidebar">
+                  <div class="dash-logo-placeholder"></div>
+                  <div class="dash-nav-item dash-nav-item--active"></div>
+                  <div class="dash-nav-item"></div>
+                  <div class="dash-nav-item"></div>
+                </div>
+                <div class="dash-main">
+                  <div class="dash-row">
+                    <div class="dash-card dash-card--accent"></div>
+                    <div class="dash-card"></div>
+                    <div class="dash-card"></div>
+                  </div>
+                  <div class="dash-chart"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">UI / Layout</span>
+              <span class="card-status card-status--live" aria-label="Status: Live">● Live</span>
+            </div>
+
+            <h3 class="card-title">Admin Dashboard UI</h3>
+
+            <p class="card-description">
+              Pixel-perfect dark-mode dashboard built with CSS Grid subgrid.
+              Fully responsive with collapsible sidebar and animated stat cards.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--html" role="listitem">HTML5</li>
+              <li class="badge badge--css" role="listitem">CSS3</li>
+              <li class="badge badge--css" role="listitem">Grid</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Admin Dashboard UI">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" aria-label="View source code of Admin Dashboard UI">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 4 -->
+
+        <!-- ─── CARD 5: JS Form Validator ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="html css javascript"
+          aria-label="Project: Smart Form Validator"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <div class="card-icon card-icon--form">
+              <div class="form-demo">
+                <div class="form-field form-field--valid">
+                  <div class="form-label-bar"></div>
+                  <div class="form-input-bar">
+                    <div class="form-check form-check--ok">✓</div>
+                  </div>
+                </div>
+                <div class="form-field form-field--error">
+                  <div class="form-label-bar"></div>
+                  <div class="form-input-bar">
+                    <div class="form-check form-check--err">✕</div>
+                  </div>
+                </div>
+                <div class="form-field">
+                  <div class="form-label-bar form-label-bar--short"></div>
+                  <div class="form-input-bar form-input-bar--focus"></div>
+                </div>
+                <div class="form-submit-btn"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">UI / UX</span>
+              <span class="card-status card-status--live" aria-label="Status: Live">● Live</span>
+            </div>
+
+            <h3 class="card-title">Smart Form Validator</h3>
+
+            <p class="card-description">
+              Real-time input validation with clear error states, regex patterns,
+              and ARIA live regions for screen reader announcements. Zero dependencies.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--html" role="listitem">HTML5</li>
+              <li class="badge badge--css" role="listitem">CSS3</li>
+              <li class="badge badge--js" role="listitem">JavaScript</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Smart Form Validator">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" aria-label="View source code of Smart Form Validator">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 5 -->
+
+        <!-- ─── CARD 6: API Data Fetcher ─── -->
+        <article
+          class="project-card"
+          role="listitem"
+          data-tags="javascript"
+          aria-label="Project: REST API Data Fetcher"
+        >
+          <div class="card-visual" aria-hidden="true">
+            <div class="card-icon card-icon--api">
+              <div class="api-demo">
+                <div class="api-request">
+                  <span class="api-method">GET</span>
+                  <span class="api-url">/api/data</span>
+                </div>
+                <div class="api-arrow">↓</div>
+                <div class="api-response">
+                  <span class="api-status">200 OK</span>
+                  <div class="api-json">
+                    <span class="json-brace">{"</span><span class="json-key">data</span><span class="json-brace">": [...]}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Frontend / API</span>
+              <span class="card-status card-status--live" aria-label="Status: Live">● Live</span>
+            </div>
+
+            <h3 class="card-title">REST API Data Fetcher</h3>
+
+            <p class="card-description">
+              Async/await fetch wrapper with loading skeletons, error boundaries,
+              and graceful fallback UI. Supports pagination and live search filtering.
+            </p>
+
+            <ul class="badge-list" role="list" aria-label="Technologies used">
+              <li class="badge badge--js" role="listitem">JavaScript</li>
+              <li class="badge badge--js" role="listitem">Fetch API</li>
+              <li class="badge badge--css" role="listitem">CSS3</li>
+            </ul>
+
+            <div class="card-actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer" aria-label="View live demo of REST API Data Fetcher">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" aria-label="View source code of REST API Data Fetcher">
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Source
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- /CARD 6 -->
+
+      </div>
+      <!-- /project-grid -->
+
+    </section>
+    <!-- /showcase -->
+
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about-inner">
+        <div class="about-text">
+          <p class="section-label" aria-hidden="true">// about</p>
+          <h2 class="section-title" id="about-heading">Who Am I?</h2>
+          <p class="about-bio">
+            I'm a Software Engineer with a deep focus on the frontend — where
+            performance meets design. I build interfaces that look great on a
+            Dribbble shot <em>and</em> pass a Lighthouse audit with flying colors.
+          </p>
+          <p class="about-bio">
+            My stack is intentionally lean: semantic HTML, battle-tested CSS, and
+            vanilla JavaScript where it counts. No bloat, no unnecessary build steps —
+            just clean, maintainable code your team can own.
+          </p>
+
+          <ul class="skills-list" role="list" aria-label="Core skills">
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true">▸</span>
+              Responsive Layout Architecture (Grid, Flexbox)
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true">▸</span>
+              Accessibility (WCAG 2.1, ARIA patterns)
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true">▸</span>
+              Performance Optimization (Core Web Vitals)
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true">▸</span>
+              Python Automation &amp; Web Scraping
+            </li>
+            <li class="skill-item">
+              <span class="skill-icon" aria-hidden="true">▸</span>
+              CSS Animation &amp; Micro-Interactions
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-card" aria-hidden="true">
+          <div class="about-card-inner">
+            <div class="about-avatar">
+              <span class="avatar-initials">MZ</span>
+              <div class="avatar-ring"></div>
+            </div>
+            <div class="about-card-info">
+              <p class="about-card-name">Mahmoud (Zero)</p>
+              <p class="about-card-title">Software Engineer &amp; UI Developer</p>
+              <div class="about-card-badges">
+                <span class="mini-badge">Available for hire</span>
+                <span class="mini-badge mini-badge--accent">Remote / Freelance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- /about -->
+
+
+    <!-- ============================================================
+         CONTACT / CTA SECTION
+    ============================================================ -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+        <p class="section-label" aria-hidden="true">// contact</p>
+        <h2 class="section-title" id="contact-heading">
+          Let's Build Something
+          <span class="title-accent">Together.</span>
+        </h2>
+        <p class="contact-sub">
+          Have a project in mind? I respond within 24 hours.
+          Let's turn your idea into a production-ready product.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:your.email@example.com" class="btn btn--primary btn--large">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Send a Message
+          </a>
+          <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--large">
+            Connect on LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- /contact -->
+
+  </main>
+  <!-- /main -->
+
+
+  <!-- ============================================================
+       SITE FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <span class="nav-logo" aria-label="Freelance Web Vault">
+          <span class="logo-bracket">{</span>
+          <span class="logo-text">WebVault</span>
+          <span class="logo-bracket">}</span>
+        </span>
+        <p class="footer-tagline">Built with precision. Delivered with pride.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#showcase" class="footer-link">Projects</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#contact" class="footer-link">Contact</a>
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="current-year"></span> Mahmoud (Zero). All rights reserved.
+        </p>
+        <p class="footer-stack" aria-label="Built with">
+          Built with <span aria-hidden="true">❤</span><span class="sr-only">love</span> using
+          <span class="mono">HTML</span> · <span class="mono">CSS</span> · <span class="mono">JS</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+  <!-- /site-footer -->
+
+
+  <script src="main.js"></script>
+</body>
+</html>
